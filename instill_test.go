@@ -216,8 +216,8 @@ func TestDetectRuntime(t *testing.T) {
 		}
 	})
 
-	t.Run("copilot via COPILOT_MODEL", func(t *testing.T) {
-		t.Setenv("COPILOT_MODEL", "gpt-4")
+	t.Run("copilot via COPILOT_CLI", func(t *testing.T) {
+		t.Setenv("COPILOT_CLI", "1")
 		got := DetectRuntime()
 		if got == nil {
 			t.Fatal("expected non-nil")
